@@ -1,0 +1,292 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #fff8ed;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #234b35;
+    color: #fff8ed;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 38px;
+}
+
+header p {
+    font-size: 17px;
+    letter-spacing: 2px;
+}
+
+nav {
+    background-color: #a64b35;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe0a3;
+}
+
+.hero {
+    min-height: 430px;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("images/banner.jpg") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #a64b35;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background-color: #234b35;
+}
+
+.about {
+    text-align: center;
+    padding: 50px 15%;
+}
+
+.about h2 {
+    color: #234b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.features {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 35px;
+    text-align: center;
+}
+
+.features div {
+    background-color: #f3e5d0;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.features h3 {
+    color: #a64b35;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #234b35;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
+
+@media (max-width: 700px) {
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    .features {
+        flex-direction: column;
+    }
+
+    .hero-content h2 {
+        font-size: 32px;
+    }
+}
+
+/* MENU PAGE */
+
+.menu-section {
+    text-align: center;
+    padding: 45px 6%;
+}
+
+.menu-section h2 {
+    color: #234b35;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.menu-section > p {
+    margin-bottom: 30px;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.menu-card {
+    background-color: #f3e5d0;
+    padding: 28px 18px;
+    border-radius: 12px;
+    border: 1px solid #d8b58b;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+}
+
+.menu-card h3 {
+    color: #a64b35;
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    margin-bottom: 12px;
+}
+
+.menu-card b {
+    color: #234b35;
+    font-size: 20px;
+}
+
+@media (max-width: 700px) {
+    .menu-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* ADMINISTRATION PAGE */
+
+.team-section {
+    text-align: center;
+    padding: 45px 6%;
+}
+
+.team-section h2 {
+    color: #234b35;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.team-section > p {
+    margin-bottom: 30px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.team-card {
+    background-color: #f3e5d0;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.team-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #a64b35;
+    margin-bottom: 12px;
+}
+
+.team-card h3 {
+    color: #234b35;
+    margin-bottom: 5px;
+}
+
+.team-card p {
+    color: #a64b35;
+    font-weight: bold;
+}
+
+@media (max-width: 700px) {
+    .team-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* CONTACT PAGE */
+
+.contact-section {
+    text-align: center;
+    padding: 50px 8%;
+}
+
+.contact-section h2 {
+    color: #234b35;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.contact-section > p {
+    margin-bottom: 30px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.contact-card {
+    background-color: #f3e5d0;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #d8b58b;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.contact-card h3 {
+    color: #a64b35;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    margin: 6px 0;
+}
+
+@media (max-width: 700px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
